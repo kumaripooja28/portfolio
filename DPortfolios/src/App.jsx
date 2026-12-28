@@ -5,6 +5,7 @@ const githubUrl = 'https://github.com/kumaripooja28'
 const linkedinUrl = 'https://www.linkedin.com/in/pooja-kumari-a72526322/'
 const emailAddress = 'kumaripooja0528@gmail.com'
 const currentYear = new Date().getFullYear()
+const resumeUrl = `${import.meta.env.BASE_URL}assets/Pooja_Kumari_Resume.pdf`
 
 const skillCategories = [
   {
@@ -177,7 +178,7 @@ function App() {
             </p>
             <div className="hero-actions">
               <a className="primary-button" href="#projects">Explore projects <ArrowIcon /></a>
-              <a className="secondary-button" href="/assets/Pooja_Kumari_Resume.pdf" download>Download résumé</a>
+              <a className="secondary-button" href={resumeUrl} download>Download résumé</a>
             </div>
             <div className="hero-social">
               <a href={githubUrl} target="_blank" rel="noreferrer">GitHub <ArrowIcon /></a>

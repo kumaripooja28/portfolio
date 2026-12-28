@@ -26,9 +26,13 @@ npm run preview
 
 The production site is generated in `dist/`.
 
-## Deployment
+## GitHub Pages deployment
 
-Build the project with `npm run build`, then deploy the contents of `dist/` to a static hosting provider such as GitHub Pages, Netlify, or Vercel. Configure the provider to use `npm run build` as the build command and `dist` as the output directory.
+The repository root contains a GitHub Actions workflow at `.github/workflows/deploy-portfolio.yml`. It builds this app from `DPortfolios/` and publishes `dist/` to GitHub Pages on pushes to `main`.
+
+In the repository settings, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Also confirm **Settings → Actions → General → Workflow permissions** allows the workflow to use the `GITHUB_TOKEN`. After the workflow succeeds, the site is available at `https://kumaripooja28.github.io/portfolio/`.
+
+To deploy manually to another static host, run `npm run build` and publish `dist/`. The Vite base path is configured for this repository's `/portfolio/` URL; change `base` in `vite.config.js` if deploying at a different path.
 
 The résumé is served from `public/assets/Pooja_Kumari_Resume.pdf` and copied to `dist/assets/` during the build. Replace that file with an updated PDF at the same path to update the download button.
 
