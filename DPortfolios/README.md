@@ -32,6 +32,8 @@ The repository root contains a GitHub Actions workflow at `.github/workflows/dep
 
 In the repository settings, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Also confirm **Settings → Actions → General → Workflow permissions** allows the workflow to use the `GITHUB_TOKEN`. After the workflow succeeds, the site is available at `https://kumaripooja28.github.io/portfolio/`.
 
+If GitHub Pages was switched to GitHub Actions after the latest code push, run **Deploy portfolio to GitHub Pages** once from the repository's **Actions** tab to publish that existing commit.
+
 To deploy manually to another static host, run `npm run build` and publish `dist/`. The Vite base path is configured for this repository's `/portfolio/` URL; change `base` in `vite.config.js` if deploying at a different path.
 
 The résumé is served from `public/assets/Pooja_Kumari_Resume.pdf` and copied to `dist/assets/` during the build. Replace that file with an updated PDF at the same path to update the download button.
